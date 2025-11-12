@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erik Muñoz | Desarrollador FullStack</title>
+
+
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="stylesBug.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="formulario.js"></script>
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      </script>
+      <script defer src="/_vercel/insights/script.js"></script>
+</head>
+
+<body>
+    <div class="theme-background">
+        <!-- Fondo tema claro -->
+        <div class="light-background"></div>
+
+        <!-- Fondo tema oscuro -->
+        <div class="dark-background">
+            <div class="dark-background-grid"></div>
+            <div class="dark-background-gradient"></div>
+        </div>
+    </div>
+
+
+    <nav class="navbar" role="navigation">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" aria-label="Inicio">
+                <div class="logo-container">
+                    <div class="logo-circle"></div>
+                    <span class="logo-text">EM</span>
+                </div>
+            </a>
+
+            <div class="nav-content">
+                <ul class="nav-links" role="menubar">
+                    <li role="none"><a href="#home" role="menuitem" class="nav-link">Inicio</a></li>
+                    <li role="none"><a href="#about" role="menuitem" class="nav-link">Sobre mí</a></li>
+                    <li role="none"><a href="#skills" role="menuitem" class="nav-link">Habilidades</a></li>
+                    <li role="none"><a href="#projects" role="menuitem" class="nav-link">Proyectos</a></li>
+                    <li role="none"><a href="#education" role="menuitem" class="nav-link">Educación</a></li>
+                    <li role="none"><a href="Erik_Muñoz_Arias_CV.pdf" role="menuitem" class="nav-link" download="/Erik_Muñoz_Arias_CV.pdf">Descargar CV</a></li>
+                    <li role="none"><a href="#contact" role="menuitem" class="nav-link">Contacto</a></li>
+                </ul>
+
+                <div class="theme-toggle" role="switch" aria-label="Alternar modo oscuro" tabindex="0">
+                    <span class="theme-icon light"><i class="fas fa-sun"></i></span>
+                    <span class="theme-icon dark"><i class="fas fa-moon"></i></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main">
+        <div id="scroll-progress-container">
+            <div id="scroll-progress"></div>
+            
+        </div>
+        <section id="home" class="hero" aria-label="Introducción">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="hero-intro">
+                            <span class="greeting" aria-label="Saludo">Hola</span>
+                            
+                        </div>
+                        <h1 class="glitch-text" data-text="Soy Erik">Soy Erik </h1>
+                        <div class="typewriter">
+                            <span class="typed-text"></span>
+                            <span class="cursor"></span>
+                        </div>
+                        <p class="hero-description">Aquí podrás conocer más sobre mi trayectoria como programador, explorar mi currículum y descubrir los proyectos en los que he trabajado. Mi pasión por la tecnología y el desarrollo de software me impulsa a crear soluciones innovadoras y de calidad, y en este espacio podrás ver un reflejo de ese esfuerzo. Navega para descubrir cómo mi experiencia y habilidades pueden contribuir a nuevos desafíos y oportunidades. ¡Gracias por visitar y no dudes en ponerte en contacto si quieres colaborar o simplemente charlar sobre tecnología!</p>
+                        <div class="cta-group">
+                            <a href="#contact" class="btn btn-primary">Contáctame</a>
+                            <a href="#projects" class="btn btn-secondary">Ver Proyectos</a>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="profile-wrapper">
+                            <div class="profile-card">
+                                <div class="profile-effects">
+                                    <div class="effect-circle"></div>
+                                    <div class="effect-grid"></div>
+                                </div>
+                                <img src="/images/perfilconfondo.png" alt="Foto de perfil"
+                                    class="profile-image">
+                                <div class="tech-stack">
+                                    <div class="tech-item" data-tooltip="HTML5">
+                                        <i class="fab fa-html5"></i>
+                                    </div>
+                                    <div class="tech-item" data-tooltip="CSS3">
+                                        <i class="fab fa-css3-alt"></i>
+                                    </div>
+                                    <div class="tech-item" data-tooltip="JavaScript">
+                                        <i class="fab fa-js"></i>
+                                    </div>
+                                    <div class="tech-item" data-tooltip="React">
+                                        <i class="fab fa-python"></i>
+                                    </div>
+                                    <div class="tech-item" data-tooltip="Astro">
+                                        <i class="fab fa-java"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about" aria-label="Sobre mí">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Quién Soy</span>
+                    <h2 class="section-title">Sobre Mí</h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-lead">Mi nombre es Erik Muñoz Arias y soy una persona entusiasta y autodidacta con una fuerte pasión por el sector tecnológico.</p>
+                        <p class="about-description"> Busco la oportunidad de contribuir y crecer profesionalmente en un entorno dinámico y de aprendizaje continuo. He realizado varios cursos de programación y mi punto fuerte son Python y Javascrip. Focalizo mis destrezas en la resolución de problemas y en un fuerte sentido del trabajo en equipo.</p>
+                        <div class="stats-grid">
+                            <div class="stat-card" data-value="1">
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Año de Experiencia</div>
+                            </div>
+                            <div class="stat-card" data-value="4">
+                                <div class="stat-number">0</div>
+                                <div class="stat-label">Proyectos Completados</div>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <div class="expertise-grid">
+                        <div class="expertise-card">
+                            <div class="expertise-logo">
+                                <div class="expertise-icon">
+                                    <i class="fab fa-java"></i>
+                                </div>
+                                <h3>Desarrollo Java</h3>
+                            </div>
+                            <p>Construyo aplicaciones robustas y escalables con Java, enfocadas en rendimiento, seguridad y mantenimiento eficiente.</p>
+                            <ul class="expertise-list">
+                                <li>Programación orientada a objetos</li>
+                                <li>Manejo de bases de datos</li>
+                                <li>Desarrollo de APIs</li>
+                            </ul>
+                        </div>
+                        <div class="expertise-card">
+                            <div class="expertise-logo">
+                                <div class="expertise-icon">
+                                    <i class="fab fa-python"></i>
+                                </div>
+                                <h3>Desarrollo Python</h3>
+                            </div>
+                            <p>Desarrollo soluciones versátiles con Python, desde automatización hasta aplicaciones web, priorizando claridad, eficiencia y escalabilidad.</p>
+                            <ul class="expertise-list">
+                                <li>Automatización de procesos</li>
+                                <li>Análisis y manipulación de datos</li>
+                                <li>Desarrollo web con Django </li>
+                            </ul>
+                        </div>
+                        <div class="expertise-card">
+                            <div class="expertise-logo">
+                                <div class="expertise-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <h3>Desarrollo web</h3>
+                            </div>
+                            <p>Diseño y construyo sitios y aplicaciones web responsivas, accesibles y optimizadas para brindar experiencias fluidas en cualquier dispositivo.</p>
+                            <ul class="expertise-list">
+                                <li>HTML5, CSS3 y JavaScript</li>
+                                <li>Integración de APIs </li>
+                                <li>Optimización de Rendimiento</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills" aria-label="Mis habilidades">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Lo Que Sé</span>
+                    <h2 class="section-title">Mis Habilidades</h2>
+                </div>
+                <div class="skills-content">
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-java"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-php"></i>
+                            <span>PHP</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-android"></i>
+                            <span>Kotlin</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-apple"></i>
+                            <span>Swift</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects" aria-label="Mis proyectos">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Mi Trabajo</span>
+                    <h2 class="section-title">Proyectos Destacados</h2>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-image">
+                          <img src="images/capturaJuego1.png" alt="Interfaz de juego" loading="lazy" />
+                          <div class="project-overlay">
+                            <div class="project-links">
+                              <a href="https://github.com/La-Salle-Gracia-FP/24-25-python-game-erikmuarlasalle" target="_blank" class="project-link" aria-label="Ver sitio en vivo">
+                                <i class="fas fa-external-link-alt"></i>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="project-content">
+                          <h3>Saltitos</h3>
+                          <p> Este proyecto de <strong>Python</strong> consiste en la creación de un juego similar al clásico juego
+                            de movil Doodle Jump. Se trata de un juego de saltos verticales donde el jugador debe ascender
+                            continuamente a través de plataformas móviles y estáticas mientras evita caer.</p>
+                          <div class="project-tech">
+                            <span>Python</span>
+                            <span>Pygame</span>
+                        
+                          </div>
+                        </div>
+                      </article>
+                    
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/portfolio.png" alt="Diseño de   sitio web "
+                                loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://portfolio-git-main-erikmuar91-gmailcoms-projects.vercel.app/" target="_blank" class="project-link"
+                                        aria-label="Ver sitio en vivo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Mi portfolio</h3>
+                            <p>Este proyecto de portafolio web está desarrollado con HTML, CSS y JavaScript, y tiene como objetivo presentar de forma profesional la trayectoria y habilidades de un desarrollador. Incluye secciones como "Sobre mí", "Habilidades", "Proyectos" y "Contacto", con una interfaz moderna, responsiva y fácil de navegar.
+
+                                </p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+
+                                <span>CSS</span>
+
+                                <span>JavaScript</span>
+                                
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/inicioJuego.png" alt="interfaz java" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/LaSalleGracia-Programacio/24-25-pr-ctica-i-equipo-5" target="_blank" class="project-link"
+                                        aria-label="Ver sitio en vivo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Casino</h3>
+                            <p>Este proyecto de <strong>Java</strong> consiste en la creación de una aplicación de casino que
+                                permite al usuario seleccionar su saldo elegido y poder jugar a diferentes minijuegos. La aplicación incluye cuatro opciones de juego: Blackjack, Tragaperras, Tres en Raya y Rojo o Negro.</p>
+                            <div class="project-tech">
+                                <span>Java</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/texto_a_voz.png" alt="Interfaz " loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/erikmuar/texto_a_voz" target="_blank"
+                                        class="project-link" aria-label="Ver sitio en vivo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Texto a Voz</h3>
+                            <p>Este proyecto de <strong>Python</strong>  consiste en el desarrollo de una aplicación que permite al usuario introducir un texto personalizado y convertirlo en audio mediante tecnología de síntesis de voz.  La aplicación está pensada como una herramienta simple pero funcional para accesibilidad, aprendizaje de idiomas o automatización de lectura.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Pygame </span>
+                                <span>gTTs </span>
+                                
+                            </div>
+                        </div>
+                    </article>
+                    
+                    
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Education Section -->
+        <section id="education" class="education" aria-label="Mi educación">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Mi Trayectoria de Aprendizaje</span>
+                    <h2 class="section-title">Educación</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2014 - 2019</div>
+                            <h3>Grado en Administración y dirección de empresas</h3>
+                            <p class="timeline-school">EAE Business School</p>
+                            <p class="timeline-description">Enfocado en la gestión estratégica de organizaciones, análisis financiero y liderazgo empresarial. Formación sólida en marketing, economía, finanzas y recursos humanos, con orientación práctica en la toma de decisiones empresariales.</p>
+                            <ul class="timeline-achievements">
+                                <li>Proyectos con enfoque en Design Thinking y metodologías ágiles
+                                </li>
+                                <li>Análisis de modelos de negocio y estudios de mercado</li>
+                                <li>Participación en simulaciones empresariales y foros de innovación</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2020 - 2021</div>
+                            <h3>Certificado de vigilancia y seguridad
+                                privada y escolta privado</h3>
+                            <p class="timeline-school">Sinergia Team & Training S.L. </p>
+                            <p class="timeline-description">Formación especializada en protección de personas, bienes e instalaciones, cumpliendo con la normativa legal vigente. Capacitación teórica y práctica en prevención de riesgos.
+                            </p>
+                            <ul class="timeline-achievements">
+                                <li>Técnicas de vigilancia y control de accesos</li>
+                                <li>Procedimientos de escolta y protección personal</li>
+                                <li>Legislación en seguridad privada y derechos fundamentales</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2024 - Presente</div>
+                            <h3>Grado superior en DAM</h3>
+                            <p class="timeline-school">La Salle Gràcia</p>
+                            <p class="timeline-description">Formación técnica especializada en el diseño, desarrollo e implementación de aplicaciones para diferentes plataformas (escritorio, móviles y web). Enfocado en programación orientada a objetos, bases de datos y buenas prácticas de desarrollo.</p>
+                            <ul class="timeline-achievements">
+                                <li>Programación en Java, Python y SQL</li>
+                                <li>Desarrollo de aplicaciones Android y de escritorio</li>
+                                <li>Gestión de bases de datos con MySQL y SQLite</li>
+                                <li>Uso de patrones de diseño y control de versiones (Git)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+       
+        <!-- Contact Section -->
+        <section id="contact" class="contact" aria-label="Contáctame">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Para más información</span>
+                    <h2 class="section-title">Contáctame</h2>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Trabajemos Juntos</h3>
+                        <p>Siempre estoy abierto a discutir nuevos proyectos, ideas creativas u oportunidades para
+                             hacer crecer tus proyectos.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+
+                                <a class="contact-link"
+                                    href="mailto:erikmuar91@gmail.com?subject=Consulta&body=Hola%20Andersson,%0A%0Aestoy%20interesado%20en%20trabajar%20contigo."><i
+                                        class="fas fa-envelope"></i><span>erikmuar91@gmail.com</span></a>
+                            </div>
+                            <div class="contact-item">
+                                <a class="contact-link" href="tel:+34617638857"><i
+                                        class="fas fa-phone"></i><span>+34617638857</span></a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Barcelona, España</span>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://github.com/erikmuar" class="social-link" aria-label="Perfil de GitHub "
+                                target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/erik-mu%C3%B1oz-arias/" class="social-link"
+                                aria-label="Perfil de LinkedIn" target="_blank">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="form-container">
+                        <form id="contactForm" class="form">
+                            <div class="form-group">
+                                <label for="email">Introduce tu correo electrónico</label>
+                                <input required name="email" id="email" type="text">
+                                <div id="emailError" class="error-message"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="textarea">Escribe tu mensaje, contactaré contigo pronto</label>
+                                <textarea required cols="50" rows="10" id="textarea" name="textarea"></textarea>
+                                <div id="textareaError" class="error-message"></div>
+                            </div>
+                            <button type="submit" class="form-submit-btn">Enviar</button>
+                            <div id="successMessage" class="success-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <div class="footer-logo">
+                    <div class="logo-container">
+                        <div class="logo-circle"></div>
+                        <span class="logo-text">EM</span>
+                    </div>
+                </div>
+                <p class="footer-description">Creando experiencias digitales que marcan la diferencia.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-section">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#about">Sobre mí</a></li>
+                        <li><a href="#skills">Habilidades</a></li>
+                        <li><a href="#projects">Proyectos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="https://github.com/erikmuar" target="_blank">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/erik-mu%C3%B1oz-arias/" target="_blank">LinkedIn</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a
+                                href="mailto:erikmuar91@gmail.com?subject=Consulta&body=Hola%20Erik,%0A%0Aestoy%20interesado%20en%20trabajar%20contigo.">erikmuar91@gmail.com</a>
+                        </li>
+                        <li><a
+                                href="tel:+34617638857">+34617638857</a>
+                        </li>
+                        <li>Barcelona, España</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>  © 2025 Erik Muñoz Arias. Todos los derechos reservados.
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
